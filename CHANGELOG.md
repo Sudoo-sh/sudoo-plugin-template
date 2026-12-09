@@ -15,6 +15,14 @@ workflow and the hub read.
   after it. A developer API token (the `SUDOO_DEVELOPER_TOKEN` secret) sends new versions only, so a first
   `v0.1.0` tag could not publish a new plugin as the README said.
 
+### Documentation
+
+- `plugin/README.md`: the contrast claim said the text keeps 7:1 on cards. Only the main and second shades do;
+  the quietest shade is 5.3:1 (light) and 5.5:1 (dark). The README now says so and lists the shades.
+- `examples/notification-channel/README.md`: added setup steps and the error a refused alert gives.
+- `examples/notification-channel/tests/test_docs.py` fails when a setting of `manifest.json` is missing from the
+  README, or its default or choices differ.
+
 ### Added
 
 - README: "Your first plugin in 10 minutes", from the template to a package a Sudoo.sh panel accepts, with every

@@ -13,12 +13,13 @@ the panel's e-mails match.
 | :--- | :--- | :--- |
 | Accent | Indigo `#3d4fb8` | Periwinkle `#9aa8ff` |
 | Page and cards | `#f7f8fb` and white | Navy `#0b0e1a` and `#10142a` |
-| Text | `#141824`, with two quieter shades | `#e6e8f2`, with two quieter shades |
+| Text | `#141824`, with two quieter shades (`#4a5163`, `#646b80`) | `#e6e8f2`, with two quieter shades (`#a3a8bf`, `#868ca6`) |
 | Charts | Indigo and teal | Periwinkle and light teal |
 | E-mails | Indigo buttons and links | |
 | Logo | A crescent moon on navy | |
 
-Spacing, sizes and motion stay the panel's. Text keeps at least 7:1 contrast on cards in both modes, and the
+Spacing, sizes and motion stay the panel's. On cards, the main text has a contrast of at least 14.8:1 in both
+modes, the second shade at least 7.7:1 and the quietest shade at least 5.3:1 (the checks ask for 4.5:1). The
 panel's "more contrast" setting makes lines firmer.
 
 ## Install
